@@ -2,6 +2,10 @@ import type { Locale } from './guides';
 
 export const codeReviews = [
   {
+    checkedAt: '2026-11-29T03:01-03:00',
+    note: { 'pt-BR': 'Adicionado 200KLIKES: 500 Fragments. O próximo código está previsto para 225 mil curtidas.', en: 'Added 200KLIKES for 500 Fragments. The next code is due at 225,000 likes.' },
+  },
+  {
     checkedAt: '2026-11-27T05:19-03:00',
     note: { 'pt-BR': 'Nenhum código novo no Trello oficial. Na página do jogo, a meta para o próximo código continua em 200 mil curtidas.', en: 'No new codes on the official Trello. The game page still lists 200,000 likes as the target for the next code.' },
   },
@@ -59,6 +63,7 @@ export function formatCodesReview(lang: Locale | 'th', includeDay = true) {
 
 export const codes = [
   { code: '175KLIKES', reward: { 'pt-BR': '1 token de reset de atributos', en: '1 Stat Reset Token', th: 'โทเคนรีเซ็ตค่าสถานะ 1 ชิ้น' }, source: 'trello' },
+  { code: '200KLIKES', reward: { 'pt-BR': '500 Fragmentos', en: '500 Fragments', th: '500 ชิ้นส่วน' }, source: 'trello' },
 ] as const;
 
 export const pendingCodes = [
