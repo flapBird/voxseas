@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from './Icon.astro';
 import CodeList from './CodeList.astro';
 import GuideLinks from './GuideLinks.astro';
+import NativeAd from './NativeAd.astro';
 import { getGuideLinks, directoryPath, routes, type SiteLocale } from '../data/guides';
 import { site } from '../data/site';
 import { codes, codesReviewedISO, formatCodesReview } from '../data/codes';
@@ -101,6 +102,10 @@ const schema = [
         <a href={`${codesHref}#${isEn || isTh ? 'redeem' : 'como-resgatar'}`}>{isTh ? 'วิธีแลกโค้ด' : isEn ? 'How to redeem' : 'Como resgatar'}</a>
       </div>
     </section>
+  </div>
+
+  <div class="shell">
+    <NativeAd lang={lang} />
   </div>
 
   <section class="start-section" aria-labelledby="start-title">

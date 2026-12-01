@@ -293,6 +293,12 @@ td { padding: 17px 18px; border-bottom: 1px solid var(--line); vertical-align: t
 .related-section { margin-top: 70px; }
 .related-section .guide-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
+/* Native ads */
+.native-ad { display: grid; gap: 10px; justify-items: center; margin-block: 34px; }
+.native-ad-label { color: #7d9396; font-size: 0.56rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
+.native-ad-slot { display: block; width: 100%; min-height: 100px; }
+.native-ad-slot > * { max-width: 100%; }
+
 /* Footer */
 .site-footer { padding-top: 58px; background: #06191f; color: var(--white); }
 .footer-grid { display: grid; grid-template-columns: minmax(0, 1.8fr); grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 55px; padding-bottom: 45px; }

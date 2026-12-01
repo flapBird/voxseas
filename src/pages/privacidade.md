@@ -11,7 +11,7 @@ Ao abrir uma página, seu navegador envia ao servidor o endereço IP e informaç
 
 ## Google, cookies de terceiros e anúncios personalizados
 
-Quando há publicidade do Google, o Google e outros fornecedores podem usar cookies para selecionar anúncios com base em visitas anteriores a este e a outros sites. Esses identificadores também podem ajudar a limitar repetições e medir resultados. Você pode ajustar a personalização na [Minha central de anúncios](https://myadcenter.google.com/) e bloquear cookies de terceiros no navegador. Desativar a personalização ainda permite anúncios contextuais. Consulte [como o Google usa dados de sites parceiros](https://policies.google.com/technologies/partner-sites?hl=pt-BR).
+O site pode exibir anúncios do Google e de outros parceiros de publicidade, incluindo banners nativos servidos por redes terceiras. Esses fornecedores podem usar cookies ou identificadores semelhantes para selecionar anúncios com base em visitas anteriores a este e a outros sites. Esses identificadores também podem ajudar a limitar repetições e medir resultados. Você pode ajustar a personalização na [Minha central de anúncios](https://myadcenter.google.com/) e bloquear cookies de terceiros no navegador. Desativar a personalização ainda permite anúncios contextuais. Consulte [como o Google usa dados de sites parceiros](https://policies.google.com/technologies/partner-sites?hl=pt-BR).
 
 ## Seus direitos pela LGPD
 

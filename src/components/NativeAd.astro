@@ -1,0 +1,25 @@
+---
+interface Props { lang?: 'pt-BR' | 'en' | 'th'; }
+const { lang = 'pt-BR' } = Astro.props;
+const label = lang === 'en' ? 'Advertisement' : lang === 'th' ? 'โฆษณา' : 'Publicidade';
+---
+<div class="native-ad" role="complementary" aria-label={label}>
+  <span class="native-ad-label">{label}</span>
+  <div id="container-e6366360f01c8c31f2765a0290b5a703" class="native-ad-slot"></div>
+</div>
+{import.meta.env.PROD && (
+  <script is:inline data-cfasync="false">
+    (() => {
+      if (!['voxseas.online', 'www.voxseas.online'].includes(window.location.hostname)) return;
+      if (!document.getElementById('container-e6366360f01c8c31f2765a0290b5a703')) return;
+      if (document.querySelector('script[data-native-ad]')) return;
+      const script = document.createElement('script');
+      script.async = true;
+      script.setAttribute('fetchpriority', 'high');
+      script.setAttribute('data-cfasync', 'false');
+      script.dataset.nativeAd = '';
+      script.src = 'https://bauval.org/21/e6366360f01c8c31f2765a0290b5a703';
+      document.body.appendChild(script);
+    })();
+  </script>
+)}

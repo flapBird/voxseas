@@ -11,7 +11,7 @@ When you open a page, your browser sends its IP address and request details to t
 
 ## Google, third-party cookies and personalized ads
 
-When Google ads are displayed, Google and other vendors may use cookies to select ads based on earlier visits to this and other sites. These identifiers can also help limit repeated ads and measure results. You can adjust personalization in [My Ad Center](https://myadcenter.google.com/) and block third-party cookies in your browser. Contextual ads can still appear with personalization off. Read [how Google uses data from partner sites](https://policies.google.com/technologies/partner-sites?hl=en).
+This site may display ads from Google and from other advertising partners, including native banners served by third-party networks. Those providers may use cookies or similar identifiers to select ads based on earlier visits to this and other sites. These identifiers can also help limit repeated ads and measure results. You can adjust personalization in [My Ad Center](https://myadcenter.google.com/) and block third-party cookies in your browser. Contextual ads can still appear with personalization off. Read [how Google uses data from partner sites](https://policies.google.com/technologies/partner-sites?hl=en).
 
 ## Your rights under Brazil’s LGPD
 
