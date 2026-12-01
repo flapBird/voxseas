@@ -2,6 +2,10 @@ import type { Locale } from './guides';
 
 export const codeReviews = [
   {
+    checkedAt: '2026-11-30T23:15-03:00',
+    note: { 'pt-BR': 'Nenhum código novo. O Trello oficial mantém 200KLIKES por 500 Fragmentos e a próxima meta em 225 mil curtidas.', en: 'No new codes. The official Trello still lists 200KLIKES for 500 Fragments and the next milestone at 225,000 likes.' },
+  },
+  {
     checkedAt: '2026-11-29T03:01-03:00',
     note: { 'pt-BR': 'Adicionado 200KLIKES: 500 Fragments. O próximo código está previsto para 225 mil curtidas.', en: 'Added 200KLIKES for 500 Fragments. The next code is due at 225,000 likes.' },
   },
