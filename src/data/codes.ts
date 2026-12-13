@@ -2,6 +2,10 @@ import type { Locale } from './guides';
 
 export const codeReviews = [
   {
+    checkedAt: '2026-12-13T09:44-03:00',
+    note: { 'pt-BR': 'Adicionados STORMFRUIT (10.000 de ouro), SORRYFORDELAY (2× XP por 60 minutos) e UPDATE1 (500 Crystals). O Trello oficial mantém a próxima meta em 225 mil curtidas.', en: 'Added STORMFRUIT for 10,000 Gold, SORRYFORDELAY for 60 minutes of double XP and UPDATE1 for 500 Crystals. The official Trello still lists the next milestone at 225,000 likes.' },
+  },
+  {
     checkedAt: '2026-11-30T23:15-03:00',
     note: { 'pt-BR': 'Nenhum código novo. O Trello oficial mantém 200KLIKES por 500 Fragmentos e a próxima meta em 225 mil curtidas.', en: 'No new codes. The official Trello still lists 200KLIKES for 500 Fragments and the next milestone at 225,000 likes.' },
   },
@@ -66,8 +70,11 @@ export function formatCodesReview(lang: Locale | 'th', includeDay = true) {
 }
 
 export const codes = [
-  { code: '175KLIKES', reward: { 'pt-BR': '1 token de reset de atributos', en: '1 Stat Reset Token', th: 'โทเคนรีเซ็ตค่าสถานะ 1 ชิ้น' }, source: 'trello' },
+  { code: 'STORMFRUIT', reward: { 'pt-BR': '10.000 de ouro', en: '10,000 Gold', th: 'ทอง 10,000 เหรียญ' }, compactReward: { 'pt-BR': 'Ouro', en: 'Gold', th: 'ทอง' }, source: 'trello' },
+  { code: 'SORRYFORDELAY', reward: { 'pt-BR': '2× XP por 60 minutos', en: 'Double XP for 60 minutes', th: 'ค่าประสบการณ์ 2 เท่า นาน 60 นาที' }, compactReward: { 'pt-BR': '2× XP', en: '2× XP', th: 'ค่าประสบการณ์ 2 เท่า' }, source: 'trello' },
+  { code: 'UPDATE1', reward: { 'pt-BR': '500 Crystals', en: '500 Crystals', th: '500 คริสตัล' }, compactReward: { 'pt-BR': 'Crystals', en: 'Crystals', th: 'คริสตัล' }, source: 'trello' },
   { code: '200KLIKES', reward: { 'pt-BR': '500 Fragmentos', en: '500 Fragments', th: '500 ชิ้นส่วน' }, source: 'trello' },
+  { code: '175KLIKES', reward: { 'pt-BR': '1 token de reset de atributos', en: '1 Stat Reset Token', th: 'โทเคนรีเซ็ตค่าสถานะ 1 ชิ้น' }, source: 'trello' },
 ] as const;
 
 export const pendingCodes = [
